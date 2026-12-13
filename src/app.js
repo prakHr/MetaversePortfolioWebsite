@@ -132,7 +132,7 @@ Ammo().then((Ammo) => {
     let mass = 0; //mass of zero = infinite mass
 
     //create grid overlay on plane
-    var grid = new THREE.GridHelper(175, 20, 0xffffff, 0xffffff);
+    var grid = new THREE.GridHelper(175, 20, 0xff0000, 0xff0000);
     grid.material.opacity = 0.5;
     grid.material.transparent = true;
     grid.position.y = 0.005;
